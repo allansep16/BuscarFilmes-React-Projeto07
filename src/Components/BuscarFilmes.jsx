@@ -7,7 +7,7 @@ function BuscaDeFilmes() {
 
   const buscarFilmes = async () => {
     try {
-      const response = await fetch(`http://www.omdbapi.com/?s=${query}&apikey=4e5987`); // Substitua pela sua chave de API
+      const response = await fetch(`https://www.omdbapi.com/?s=${query}&apikey=4e5987`); // Substitua pela sua chave de API
       const data = await response.json();
       if (data.Response === 'True') {
         setFilmes(data.Search);
